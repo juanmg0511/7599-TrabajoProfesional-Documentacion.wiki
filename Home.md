@@ -14,3 +14,7 @@ Asimismo, se proveerán accesos a las **wikis** de documentación de los distint
 
 - Juan Manuel Gonzalez
 - Diego Martins Forgan
+
+[Facultad de Ingeniería](https://www.fi.uba.ar) - [Universidad de Buenos Aires](https://www.uba.ar)  
+75.99 - Trabajo Profesional en Ingeniería en Informática  
+1C 2022
