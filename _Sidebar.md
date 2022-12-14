@@ -1,24 +1,30 @@
 # [Home][#]
 ## Documentación Proyecto
-### Instalación
-* [Requisitos previos][#]
-* [Deploy local][#]
-* [Uso de setuptools][#]
-### Configuración
-* [Configuraciones propias de Compose][#]
-* [Variables de entorno][#]
-* [Configuración de Gunicorn][#]
-* [Condiciones de inicialización][#]
+### Equipo
+* [Integrantes][#]
+* [Aspectos de organización y comunicación][#]
+### Gestión de proyecto
+* [Organización][#]
+* [Seguimiento de avance][#]
+* [Asignación de tareas][#]
+* [Testing y seguimiento de issues][#]
+* [Estrategia para el diseño de la solución][#]
+### General
+* [Lecciones aprendidas][#]
+* [Dificultades encontradas][#]
+* [Deuda técnica][#]
+* [Migración a plataformas *mobile*][#]
 ## FIUBA CloudSync
-### Instalación
-* [Requisitos previos][#]
-* [Deploy local][#]
-* [Uso de setuptools][#]
+### General
+* [Arquitectura][#]
+* [Deploy de componentes][#]
+* [Ambientes][#]
+* [Continuous Integration][#]
+* [Testing]
 ### Configuración
-* [Configuraciones propias de Compose][#]
-* [Variables de entorno][#]
-* [Configuración de Gunicorn][#]
-* [Condiciones de inicialización][#]
+* [Configuración de Domino][#]
+* [Configuración de CDN][#]
+* [Configuración de Heroku][#]
 ## Acceso a documentación de componentes
 * [Juego Roguelike: "Escape from NODNOL"][wiki-jue]
 * [FIUBA CloudSync: AuthServer][wiki-aus]
