@@ -1,7 +1,6 @@
 # [Home][#]
 ## Documentación Proyecto
 ### Equipo
-* [Integrantes][#]
 * [Aspectos de organización y comunicación][#]
 ### Gestión de proyecto
 * [Organización][#]
