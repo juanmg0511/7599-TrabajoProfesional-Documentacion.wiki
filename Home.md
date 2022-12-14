@@ -3,6 +3,8 @@
 75.99 - Trabajo Profesional en Ingeniería en Informática  
 1C 2022
 
+## Introducción
+
 Bienvenido a la documentación del trabajo profesional. En esta wiki se documentarán:
 
 - Aspectos generales del proyecto.
