@@ -20,10 +20,10 @@
 * [Configuración de Gunicorn][#]
 * [Condiciones de inicialización][#]
 ## Acceso a documentación de componentes
-* [Wiki Juego Roguelike: "Escape from NODNOL"][wiki-jue]
-* [Wiki FIUBA CloudSync: AuthServer][wiki-aus]
-* [Wiki FIUBA CloudSync: AppServer][wiki-aps]
-* [Wiki FIUBA CloudSync: Web Admin][wiki-waa]
+* [Juego Roguelike: "Escape from NODNOL"][wiki-jue]
+* [FIUBA CloudSync: AuthServer][wiki-aus]
+* [FIUBA CloudSync: AppServer][wiki-aps]
+* [FIUBA CloudSync: Web Admin][wiki-waa]
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
 [wiki-jue]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
