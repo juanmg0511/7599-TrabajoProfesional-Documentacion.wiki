@@ -4,6 +4,7 @@
 * [Aspectos de organización y comunicación][#]
 ### Gestión de proyecto
 * [Organización][#]
+* [Planificación][#]
 * [Seguimiento de avance][#]
 * [Asignación de tareas][#]
 * [Testing y seguimiento de issues][#]
