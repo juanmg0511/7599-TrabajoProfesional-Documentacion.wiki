@@ -8,9 +8,9 @@
 * [Asignación de tareas][#]
 * [Testing y seguimiento de issues][#]
 * [Estrategia para el diseño de la solución][#]
-### General
-* [Lecciones aprendidas][#]
+### Reflexión
 * [Dificultades encontradas][#]
+* [Lecciones aprendidas][#]
 * [Deuda técnica][#]
 * [Migración a plataformas *mobile*][#]
 ## FIUBA CloudSync
