@@ -19,7 +19,7 @@
 * [Deploy de componentes][#]
 * [Ambientes][#]
 * [Continuous Integration][#]
-* [Testing]
+* [Testing][#]
 ### Configuración
 * [Configuración de Domino][#]
 * [Configuración de CDN][#]
