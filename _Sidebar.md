@@ -25,7 +25,7 @@
 * [Configuración de Domino][#]
 * [Configuración de CDN][#]
 * [Configuración de Heroku][#]
-## Documentación de componentes
+## Wikis de componentes
 * [Juego Roguelike: "Escape from NODNOL"][wiki-jue]
 * [FIUBA CloudSync: AuthServer][wiki-aus]
 * [FIUBA CloudSync: AppServer][wiki-aps]
