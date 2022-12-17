@@ -1,7 +1,7 @@
 # [Home][#]
 ## Documentación del Proyecto
 ### Equipo
-* [Aspectos de organización y comunicación][#]
+* [Aspectos de organización y comunicación][doc-eq-as]
 ### Gestión de proyecto
 * [Organización][#]
 * [Planificación][#]
@@ -32,6 +32,7 @@
 * [FIUBA CloudSync: Web Admin][wiki-waa]
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
+[doc-eq-as]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Equipo-(aspectos-de-organizaci%C3%B3n-y-comunicaci%C3%B3n)
 [wiki-jue]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [wiki-aus]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki
 [wiki-aps]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki
