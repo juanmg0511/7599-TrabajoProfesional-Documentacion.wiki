@@ -4,7 +4,7 @@ El uso de este servicio permitió, entre otras cosas, utilizar un certificado co
 
 En el siguiente diagrama se puede ver el rol que cumple la CDN respecto a los otros componentes de la solución:
 
-![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/blob/main/Documentos/FIUBA%20CloudSync/Diagramas/CloudSync.CloudFlare.v1.00.diagram.drawio.png "Configuración de CloudFlare FIUBA CloudSync"
+![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/blob/main/Documentos/FIUBA%20CloudSync/Diagramas/CloudSync.CloudFlare.v1.00.diagram.drawio.png "Configuración de CloudFlare FIUBA CloudSync")
 
 ## Configuración DNS
 
