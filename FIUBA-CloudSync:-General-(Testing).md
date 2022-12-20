@@ -15,4 +15,4 @@ Estos datos fueron *mockeados* seleccionando tipos de datos adecuados y coherent
 
 Se destaca que las pruebas aquí mencionadas fueron realizadas únicamente por los desarrolladores del proyecto, y que se invirtió una cantidad considerable de tiempo en el testing de integración con el juego, al momento de implementar la comunicación, lo que permitió detectar errores y la necesidad de efectuar ajustes a la funcionalidad.
 
-Se considera el esfuerzo realizado como suficiente para una implementación inicial, no productiva.
+Se considera el esfuerzo realizado como suficiente para una implementación inicial, no productiva, resultado de un trabajo práctico.
