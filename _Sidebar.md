@@ -24,6 +24,7 @@
 * [Domino][fcs-cf-dom]
 * [CloudFlare][fcs-cf-cdn]
 * [Heroku][fcs-cf-hek]
+* [MongoDB Atlas][fcs-cf-mdb]
 ## Wikis de componentes
 * [Juego Roguelike: "Escape from NODNOL"][wiki-jue]
 * [FIUBA CloudSync: AuthServer][wiki-aus]
@@ -50,6 +51,7 @@
 [fcs-cf-dom]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-Configuraci%C3%B3n-(Dominio)
 [fcs-cf-cdn]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-Configuraci%C3%B3n-(CloudFlare)
 [fcs-cf-hek]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-Configuraci%C3%B3n-(Heroku)
+[fcs-cf-mdb]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-Configuraci%C3%B3n-(MongoDB-Atlas)
 [wiki-jue]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [wiki-aus]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AuthServer/wiki
 [wiki-aps]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/wiki
