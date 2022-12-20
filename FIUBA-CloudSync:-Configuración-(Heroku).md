@@ -1,11 +1,11 @@
 Se trabajó con 6 apps de Heroku, todas ellas con el stack **container**. El listado es:
 
-- PROD
+- **PROD**
   - fiuba-pr-7599-cs-auth-server
   - fiuba-pr-7599-cs-app-server
   - fiuba-pr-7599-cs-app-web-admin
 
-- QA
+- **QA**
   - fiuba-qa-7599-cs-auth-server
   - fiuba-qa-7599-cs-app-server
   - fiuba-qa-7599-cs-app-web-admin
