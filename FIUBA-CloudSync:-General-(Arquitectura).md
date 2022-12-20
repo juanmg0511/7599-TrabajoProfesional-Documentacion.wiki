@@ -20,3 +20,5 @@ Las responsabilidades de estos componentes son:
   - Operaciones CRUD sobre entidades.
   - Consulta de *logs* de los servidores.
   - Formulario de reseteo de contraseñas de usuarios.
+
+Las bases de datos de ambos servidores se hostearon en [MongoDB Atlas](https://www.mongodb.com/home), con el *free tier* M0.
