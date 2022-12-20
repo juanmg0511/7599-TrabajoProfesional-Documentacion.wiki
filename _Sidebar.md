@@ -15,11 +15,10 @@
 * [Deuda técnica][doc-re-dt]
 * [Migración a plataformas *mobile*][doc-re-mi]
 ## FIUBA CloudSync
-### General
+### [General][fcs-ge]
 * [Arquitectura][fcs-ge-arq]
 * [Deploy de componentes][fcs-ge-dcp]
 * [Ambientes][fcs-ge-amb]
-* [Continuous Integration][fcs-ge-cid]
 * [Testing][fcs-ge-tst]
 ### Configuración
 * [Domino][fcs-cf-dom]
@@ -43,10 +42,10 @@
 [doc-re-le]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Lecciones-aprendidas)
 [doc-re-dt]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Deuda-t%C3%A9cnica)
 [doc-re-mi]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Migraci%C3%B3n-a-plataformas-mobile)
+[fcs-ge]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-General
 [fcs-ge-arq]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-General-(Arquitectura)
 [fcs-ge-dcp]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-General-(Deploy-de-componentes)
 [fcs-ge-amb]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-General-(Ambientes)
-[fcs-ge-cid]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-General-(Continuous-Integration)
 [fcs-ge-tst]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-General-(Testing)
 [fcs-cf-dom]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-Configuraci%C3%B3n-(Dominio)
 [fcs-cf-cdn]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-Configuraci%C3%B3n-(CloudFlare)
