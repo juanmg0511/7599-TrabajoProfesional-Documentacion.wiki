@@ -1,5 +1,9 @@
 X
 
+![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/blob/main/Documentos/FIUBA%20CloudSync/Diagramas/CloudSync.CloudFlare.v1.00.diagram.drawio.png "Configuración de CloudFlare, FIUBA CloudSync")
+
+
+
 
 ### Configuración QA
 
