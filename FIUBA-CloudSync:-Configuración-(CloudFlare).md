@@ -40,6 +40,6 @@ Si bien esto representa un problema **importante** en un deploy productivo, se c
 
 ## Protección y Performance
 
-Un último punto a mencionar está relacionado a la habilitación de los otros servicios provistos por CloudFlare, como la protección contra *bots* o ataques del tipo DDoS, o mejoras de performance que permiten mejorar los tiempos de respuesta y ahorrar ancho de banda.
+Un último punto a mencionar está relacionado a la habilitación de los otros servicios provistos por CloudFlare, como la protección contra *bots* o ataques del tipo DDoS, u optimizaciones de performance que permiten mejorar los tiempos de respuesta y ahorrar ancho de banda.
 
 Estos servicios fueron habilitados con su configuración default, así como también los *analytics* del sitio, que permiten la visualización de información sobre el tráfico en el sitio.
