@@ -8,7 +8,8 @@ Cada repositorio en GitHub cuenta con 3 *branches*, con la siguiente configuraci
 - **QA**: deploy a Heroku, ambiente de QA.
 - **Main**: deploy a Heroku, ambiente PROD.
 
-https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/blob/main/Documentos/FIUBA%20CloudSync/Diagramas/CloudSync.Deploy.v1.00.diagram.drawio.png
+![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/blob/main/Documentos/FIUBA%20CloudSync/Diagramas/CloudSync.Deploy.v1.00.diagram.drawio.png
+ "Pipeline CI FIUBA CloudSync")
 
 En este contexto, ante un *push* en los repositorios, se realizan las siguientes que se describe a continuación:
 
