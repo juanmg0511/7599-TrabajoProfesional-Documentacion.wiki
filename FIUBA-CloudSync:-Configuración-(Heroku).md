@@ -14,4 +14,7 @@ A nivel configuración, independientemente de las variables de entorno necesaria
 
 Se destaca que no fue posible configurar los keys y certificados de la CDN CloudFlare para poder encriptar la conexión, dado que para ello es necesario subir de *tier*. Esto fue evaluado por el equipo y se consensuó con el tutor que era carente de sentido visto que el resto de los servicios, como ser la base de datos, seguían operando en modalidad *free*.
 
+Se puede consultar más sobre las limitaciones del plan elegido en la página:  
+https://devcenter.heroku.com/articles/eco-dyno-hours
+
 A nivel permisos, cuentan con permisos en las apps los desarrolladores y el tutor.
