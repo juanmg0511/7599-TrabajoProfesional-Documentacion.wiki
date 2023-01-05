@@ -39,7 +39,7 @@
 * [FIUBA CloudSync: Web Admin][wiki-waa]
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
-[doc-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
+[doc-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Introducci%C3%B3n
 [doc-in-des]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
 [doc-in-art]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
 [doc-in-obj]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
