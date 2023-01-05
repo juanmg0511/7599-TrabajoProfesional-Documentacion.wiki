@@ -6,9 +6,9 @@ Con PCG podemos atacar ambos problemas ya que ciertos componentes se crearán al
 
 ## Características de un juego *roguelike*
 
-Dentro de los tipos de juegos que utilizan PCG como base, se encuentran los juegos *roguelike*.​ Una definición simple es que se trata de cualquier juego que haya sido inspirado, en forma directa o indirecta, por el juego ​*Rogue*​, lanzado en el año 1980. En forma más específica, se trata de un sub-género de juegos del tipo Role Playing Game (RPG) que comparten ciertas características con dicho juego, como ser la muerte permanente del jugador (conocido en el ambiente como ​*perma-death​*), el uso de PCG para la creación de niveles, enemigos y tesoros, entre otros elementos, y la dinámica de juego por turnos.
+Dentro de los tipos de juegos que utilizan PCG como base, se encuentran los juegos *roguelike*.​ Una definición simple es que se trata de cualquier juego que haya sido inspirado, en forma directa o indirecta, por el juego ​*Rogue*<sup>1</sup>​, lanzado en el año 1980. En forma más específica, se trata de un sub-género de juegos del tipo Role Playing Game (RPG<sup>2</sup>) que comparten ciertas características con dicho juego, como ser la muerte permanente del jugador (conocido en el ambiente como ​*perma-death​*), el uso de PCG para la creación de niveles, enemigos y tesoros, entre otros elementos, y la dinámica de juego por turnos.
 
-Tomando como premisa esta definición básica, han existido a lo largo de los años diversos intentos por definir el género en forma más estricta. Una de las más populares es la “Interpretación de Berlín”​​, surgida de la ​*Roguelike Development Conference* del año 2008. En dicho evento, se consensuaron ciertas características ​core que hacen al género, clasificadas como “deseables de alto valor” o “deseables de bajo valor”.
+Tomando como premisa esta definición básica, han existido a lo largo de los años diversos intentos por definir el género en forma más estricta. Una de las más populares es la “Interpretación de Berlín”​​<sup>3</sup>, surgida de la ​*Roguelike Development Conference* del año 2008. En dicho evento, se consensuaron ciertas características ​core que hacen al género, clasificadas como “deseables de alto valor” o “deseables de bajo valor”.
 
 Entre las características deseables de alto valor, se incluyen:
 * **Generación de entorno en forma aleatoria**: ​el mundo del juego debe ser generado en forma aleatoria (o procedural), de una forma que incentive la re-jugabilidad.
@@ -29,6 +29,13 @@ Entre las características deseables de bajo valor, se incluyen:
 * **Calabozos**: los juegos ​*roguelike* contienen calabozos, definidos como niveles compuestos por habitaciones y pasillos.
 * **Números**: los números utilizados para describir al personaje (salud, atributos, etc.) se muestran deliberadamente.
 
-Esta definición, si bien es popular y resulta aceptada en el ambiente, ha generado cierta polémica dada algunas de las características, tal como menciona el reconocido desarrollador *​roguelike* Darren Grey en su blog​. Por ejemplo, podemos citar el uso de caracteres ASCII para la representación gráfica o la necesidad de incluir calabozos.
+Esta definición, si bien es popular y resulta aceptada en el ambiente, ha generado cierta polémica dada algunas de las características, tal como menciona el reconocido desarrollador *​roguelike* Darren Grey en su blog<sup>4</sup>​. Por ejemplo, podemos citar el uso de caracteres ASCII para la representación gráfica o la necesidad de incluir calabozos.
 
 En base a este tipo de críticas, en la comunidad se ha adoptado esta definición en forma parcial, y el término ​roguelike ha pasado a ser sinónimo de “juego con elementos o características ​*roguelike*​”, en vez de adoptar la definición en forma exacta.
+
+---
+
+<sup>1</sup> Rogue (video game). Wikipedia: ​https://en.wikipedia.org/wiki/Rogue_(video_game)​.
+<sup>2</sup> Role-playing Game. Wikipedia: ​https://en.wikipedia.org/wiki/Role-playing_game​.
+<sup>3</sup> Berlin Interpretation. Roguebasin: http://roguebasin.roguelikedevelopment.org/index.php?title=Berlin_Interpretation​.
+<sup>4</sup> Screw the Berlin Interpretation! Games of Grey. Blog personal de Darren Grey: http://www.gamesofgrey.com/blog/?p=403​.
