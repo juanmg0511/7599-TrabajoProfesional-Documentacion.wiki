@@ -5,4 +5,5 @@ El principal campo de conocimiento de nuestra propuesta será la creación proce
 En este contexto, serán entonces ejemplos de posible contenido a generar: niveles, mapas, reglas de juego, texturas, items, quests, música, armas, vehículos, personajes, etc.
 
 ---
+
 <sup>1</sup>​ Noor Shaker, Julian Togelius, and Mark J. Nelson. ​*Procedural Content Generation in Games: A Textbook and an Overview of Current Research​*. Springer [2016], sección 1.1.
