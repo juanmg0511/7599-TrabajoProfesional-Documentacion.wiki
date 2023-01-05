@@ -1,5 +1,10 @@
 # [Home][#]
 ## Documentación del Proyecto
+### [Introducción][#]
+* [Descripción del Problema][#]
+* [Estado del Arte][#]
+* [Objetivos][#]
+* [Características del Trabajo][#]
 ### Equipo
 * [Aspectos de organización y comunicación][doc-eq-as]
 ### Gestión de proyecto
@@ -14,6 +19,8 @@
 * [Lecciones aprendidas][doc-re-le]
 * [Deuda técnica][doc-re-dt]
 * [Migración a plataformas *mobile*][doc-re-mi]
+* [Próximos pasos][#]
+* [Conclución][#]
 ## FIUBA CloudSync
 ### [General][fcs-ge]
 * [Arquitectura][fcs-ge-arq]
