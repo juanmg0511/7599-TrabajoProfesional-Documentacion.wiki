@@ -1,3 +1,5 @@
+# Tecnologías
+
 En esta sección discutiremos las principales tecnologías que formarán parte de este Trabajo Profesional. Como premisa, el juego se desarrollará para la plataforma de PC debido a que es la que a nuestro criterio cuenta con menores limitaciones de performance a comparación de otras, como por ejemplo mobile.
 
 ## Unity
