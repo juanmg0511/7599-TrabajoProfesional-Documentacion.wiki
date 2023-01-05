@@ -1,10 +1,10 @@
 # [Home][#]
 ## Documentación del Proyecto
-### [Introducción][#]
-* [Descripción del Problema][#]
-* [Estado del Arte][#]
-* [Objetivos][#]
-* [Características del Trabajo][#]
+### [Introducción][doc-in]
+* [Descripción del Problema][doc-in-des]
+* [Estado del Arte][doc-in-art]
+* [Objetivos - Alcance][doc-in-obj]
+* [Características del Trabajo][doc-in-feat]
 ### Equipo
 * [Aspectos de organización y comunicación][doc-eq-as]
 ### Gestión de proyecto
@@ -19,8 +19,8 @@
 * [Lecciones aprendidas][doc-re-le]
 * [Deuda técnica][doc-re-dt]
 * [Migración a plataformas *mobile*][doc-re-mi]
-* [Próximos pasos][#]
-* [Conclución][#]
+* [Próximos pasos][doc-re-pp]
+* [Conclución][doc-re-co]
 ## FIUBA CloudSync
 ### [General][fcs-ge]
 * [Arquitectura][fcs-ge-arq]
@@ -39,6 +39,11 @@
 * [FIUBA CloudSync: Web Admin][wiki-waa]
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
+[doc-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
+[doc-in-des]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
+[doc-in-art]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
+[doc-in-obj]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
+[doc-in-feat]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
 [doc-eq-as]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Equipo-(Aspectos-de-organizaci%C3%B3n-y-comunicaci%C3%B3n)
 [doc-gp-org]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Gesti%C3%B3n-de-Proyecto-(Organizaci%C3%B3n)
 [doc-gp-pln]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Gesti%C3%B3n-de-Proyecto-(Planificaci%C3%B3n)
@@ -50,6 +55,8 @@
 [doc-re-le]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Lecciones-aprendidas)
 [doc-re-dt]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Deuda-t%C3%A9cnica)
 [doc-re-mi]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Migraci%C3%B3n-a-plataformas-mobile)
+[doc-re-pp]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
+[doc-re-co]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
 [fcs-ge]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-General
 [fcs-ge-arq]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-General-(Arquitectura)
 [fcs-ge-dcp]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/FIUBA-CloudSync:-General-(Deploy-de-componentes)
