@@ -4,7 +4,7 @@ En esta sección discutiremos las principales tecnologías que formarán parte d
 
 ## Unity
 
-Para la implementación del juego, utilizaremos el motor Unity1​, que actualmente representa no sólo el estado del arte en creación de videojuegos, si no que se trata además de uno de los más populares del mercado.
+Para la implementación del juego, utilizaremos el motor Unity​, que actualmente representa no sólo el estado del arte en creación de videojuegos, si no que se trata además de uno de los más populares del mercado.
 
 Unity es un motor de videojuego multiplataforma creado por Unity Technologies. Unity está disponible como plataforma de desarrollo para Microsoft Windows, macOS y Linux.
 
