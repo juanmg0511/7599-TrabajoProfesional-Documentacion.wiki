@@ -32,8 +32,13 @@ Dado que existe una gran variedad de estrategias para lograr este objetivo, a co
 ## Dificultad adaptativa
 En pocas palabras, esta funcionalidad apunta a dotar a los distintos enemigos con una IA competente para que el juego sea “jugable” y mínimamente desafiante.
 
-Para ello, diseñaremos el juego con una curva de dificultad adaptativa (DDA), basada por ejemplo en los conceptos desarrollados para el sistema de DDA Hamlet, es decir que si el juego es superado con facilidad por el usuario, cada nivel generado de manera procedural aumentará su dificultad en función de ciertos parámetros y así también lo harán los enemigos. Para evitar que el juego sea frustrante, sucederá lo contrario si el usuario comienza a perder muchas veces.
+Para ello, diseñaremos el juego con una curva de dificultad adaptativa (DDA<sup>1</sup>), basada por ejemplo en los conceptos desarrollados para el sistema de DDA Hamlet<sup>2</sup>, es decir que si el juego es superado con facilidad por el usuario, cada nivel generado de manera procedural aumentará su dificultad en función de ciertos parámetros y así también lo harán los enemigos. Para evitar que el juego sea frustrante, sucederá lo contrario si el usuario comienza a perder muchas veces.
 
 ## Uso de la nube
 
 Finalmente, se contará con la posibilidad de guardar los puntajes en la nube, sincronizándose en los distintos dispositivos del usuario, y generando ránkings de jugadores. Para lograr esto se desarrollará y desplegará un servicio, denominado FIUBA CloudSync.
+
+---
+
+<sup>1</sup> Mohammad Zohaib, ​*Dynamic Difficulty Adjustment (DDA) in Computer Games: A Review​, Advances in Human-Computer Interaction​*, vol. 2018, Article ID 5681652, 12pages, 2018. https://doi.org/10.1155/2018/5681652​.  
+<sup>2</sup> Hunicke, Robin & Chapman, Vernell. ​*AI for dynamic difficulty adjustment in games. Challenges in game artificial intelligence AAAI workshop 2*.​ 2004. https://www.researchgate.net/publication/228889029_AI_for_dynamic_difficulty_adjustment_in_games​.
