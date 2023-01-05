@@ -4,4 +4,4 @@ Adicionalmente, con una frecuencia inicialmente mensual, pero a partir de julio 
 
 Se creó un *workspace* en Notion, que fue utilizado como repositorio central de las actividades del proyecto, con una página de bienvenida con links a los distintos recursos, un calendario de reuniones, las minutas de reunión, y un tablero para la asignación y seguimiento de las distintas tareas.
 
-En cuanto a la **comunicación**, se creó un canal privado en el *workspace* de Slack perteneciente a la materia dictada en la facultad por el tutor del trabajo. Adicionalmente, los desarrolladores utilizaron la aplicación WhatsApp para sus comunicaciones.
+En cuanto a la comunicación, se creó un canal privado en el *workspace* de Slack perteneciente a la materia dictada en la facultad por el tutor del trabajo. Adicionalmente, los desarrolladores utilizaron la aplicación WhatsApp para sus comunicaciones.
