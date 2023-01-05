@@ -3,8 +3,8 @@
 ### [Introducción][doc-in]
 * [Descripción del Problema][doc-in-des]
 * [Estado del Arte][doc-in-art]
-* [Objetivos][doc-in-obj]
 * [Características del Trabajo][doc-in-feat]
+* [Objetivos][doc-in-obj]
 * [Alcance][doc-in-alc]
 ### Equipo
 * [Aspectos de organización y comunicación][doc-eq-as]
@@ -43,8 +43,8 @@
 [doc-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Introducci%C3%B3n
 [doc-in-des]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Introducci%C3%B3n-(Descripci%C3%B3n-del-Problema)
 [doc-in-art]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Introducci%C3%B3n-(Estado-del-Arte)
-[doc-in-obj]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Introducci%C3%B3n-(Objetivos)
 [doc-in-feat]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Introducci%C3%B3n-(Caracter%C3%ADsticas-del-Trabajo)
+[doc-in-obj]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Introducci%C3%B3n-(Objetivos)
 [doc-in-alc]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Introducci%C3%B3n-(Alcance)
 [doc-eq-as]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Equipo-(Aspectos-de-organizaci%C3%B3n-y-comunicaci%C3%B3n)
 [doc-gp-org]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Gesti%C3%B3n-de-Proyecto-(Organizaci%C3%B3n)
