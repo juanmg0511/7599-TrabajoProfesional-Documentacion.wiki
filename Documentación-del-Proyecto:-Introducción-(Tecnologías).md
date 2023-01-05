@@ -25,6 +25,7 @@ Presentamos en la siguiente tabla las herramientas y tecnologías que utilizarem
 | Categoría | Herramientas |
 | --- | --- |
 | Lenguajes de programación | C#, Python |
+| Motor de Base de Datos | MongoDB |
 | Entorno de desarrollo | MS Visual Studio, Unity Development Platform |
 | Implementación de servers | Docker |
 | Hosting de servicios en la nube | Heroku |
