@@ -36,6 +36,6 @@ En base a este tipo de críticas, en la comunidad se ha adoptado esta definició
 ---
 
 <sup>1</sup> Rogue (video game). Wikipedia: ​https://en.wikipedia.org/wiki/Rogue_(video_game)​.  
-<sup>2</sup> Role-playing Game. Wikipedia: ​https://en.wikipedia.org/wiki/Role-playing_game​.  
+<sup>2</sup> Role-playing Game. Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/role-playing-game.  
 <sup>3</sup> Berlin Interpretation. Roguebasin: http://roguebasin.roguelikedevelopment.org/index.php?title=Berlin_Interpretation​.  
 <sup>4</sup> Screw the Berlin Interpretation! Games of Grey. Blog personal de Darren Grey: http://www.gamesofgrey.com/blog/?p=403​.
