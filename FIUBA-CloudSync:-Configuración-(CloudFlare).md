@@ -35,7 +35,7 @@ Para el ambiente de PROD fueron definidas las rutas:
 
 ## SSL
 
-Otro aspecto importante fue la configuración SSL de la plataforma. En principio, se fuerza el uso de HTTP, y con el certificado provisto quedan cubiertas las necesidades entre los clientes y CloudFlare.
+Otro aspecto importante fue la configuración SSL de la plataforma. En principio, se fuerza el uso de HTTPS, y con el certificado provisto quedan cubiertas las necesidades entre los clientes y CloudFlare.
 
 Para la conexión entre la CDN y los servicios, cómo se ve en el diagrama, sólo se pudo configurar el esquema de conexión en modo **Flexible**, que utiliza el protocolo HTTP. Si bien se generaron los *Edge Certificates* correspondientes para habilitar el modo **Full (strict)**, que utiliza encriptación y requiere certificados en los servers, era necesario subir el *tier* en Heroku para poder instalarlos.
 
