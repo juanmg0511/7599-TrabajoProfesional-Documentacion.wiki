@@ -7,10 +7,10 @@
 * [Tecnologías][doc-in-tech]
 * [Objetivos y alcance][doc-in-obj]
 ### Gestión de proyecto
-* [Organización][doc-gp-org]
 * [Planificación][doc-gp-pln]
-* [Esfuerzo de testing][doc-gp-tst]
+* [Organización][doc-gp-org]
 * [Diseño de la solución][doc-gp-est]
+* [Esfuerzo de testing][doc-gp-tst]
 ### Reflexión
 * [Dificultades encontradas][doc-re-de]
 * [Lecciones aprendidas][doc-re-le]
