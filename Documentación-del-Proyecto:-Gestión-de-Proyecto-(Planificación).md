@@ -50,7 +50,7 @@ Esto se debe a que por lo general necesitamos de varias sesiones de aprendizaje/
 
 ## Seguimiento de avance
 
-El seguimiento del avance en el trabajo se realizó mediante las reuniones de avance con el tutor, documentándolo en un tablero en la plataforma Notion, y a nivel _macro_ se llevó la planificación en forma de diagrama de Gantt.
+El seguimiento del avance en el trabajo se realizó mediante las reuniones de avance con el tutor, documentándolo en un tablero en la plataforma [Notion](https://www.notion.so/cea066352ad74042b1a85bb06ed246f1?v=df5f64da06df47daa2f3477a10fa6628), y a nivel _macro_ se llevó la planificación en forma de diagrama de Gantt.
 
 Se adjunta a continuación el cronograma del proyecto terminado:
 
