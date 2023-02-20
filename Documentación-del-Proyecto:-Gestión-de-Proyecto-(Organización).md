@@ -15,9 +15,7 @@ La organización y coordinación del equipo de trabajo se basó en la realizaci�
 * **De trabajo**: con frecuencia semanal, entre los desarrolladores, para determinar los pasos a seguir en la semana siguiente, asignar tareas, y rever status.
 * **De seguimiento**: con frecuencia mensual, entre los desarrolladores y el tutor, a fin mostrar avance, recibir feedback y determinar el rumbo del desarrollo.
 
-Estas reuniones fueron documentadas en [minutas](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/tree/main/Minutas), disponibles en el repositorio de Documentación del proyecto.
-
-Una mención especial merecen también las reuniones que fueron realizadas para el diseño del juego, en lo que respecta a los aspectos funcionales:
+Estas reuniones fueron documentadas en [minutas](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/tree/main/Minutas), disponibles en el repositorio de Documentación del proyecto. Una mención especial merecen también las reuniones que fueron realizadas para el diseño del juego, en lo que respecta a los aspectos funcionales:
 
 * Nombre del juego, personajes e historia.
 * Reglas y modo de juego.
