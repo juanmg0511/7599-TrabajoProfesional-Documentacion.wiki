@@ -1,9 +1,9 @@
 ## Composición del equipo
 El equipo de trabajo estuvo compuesto por:
 
-* Tutor
+* **Tutor:**
   * Leandro Ferrigno
-* Desarrolladores
+* **Desarrolladores:**
   * Juan Manuel Gonzalez
   * Diego Martins Forgan
 
