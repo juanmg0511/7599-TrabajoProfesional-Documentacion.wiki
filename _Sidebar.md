@@ -9,7 +9,7 @@
 ### Gestión de proyecto
 * [Organización][doc-gp-org]
 * [Planificación][doc-gp-pln]
-* [Esfuerzo de Testing][doc-gp-tst]
+* [Esfuerzo de testing][doc-gp-tst]
 * [Diseño de la solución][doc-gp-est]
 ### Reflexión
 * [Dificultades encontradas][doc-re-de]
