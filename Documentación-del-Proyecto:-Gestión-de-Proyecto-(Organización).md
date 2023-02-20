@@ -3,7 +3,6 @@ El equipo de trabajo estuvo compuesto por:
 
 * Tutor
   * Leandro Ferrigno
-
 * Desarrolladores
   * Juan Manuel Gonzalez
   * Diego Martins Forgan
