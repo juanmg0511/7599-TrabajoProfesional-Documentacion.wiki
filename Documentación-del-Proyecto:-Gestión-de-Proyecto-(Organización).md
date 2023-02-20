@@ -38,9 +38,9 @@ Dado que el tablero de Notion contenía tarjetas para las iteraciones y tareas _
 * **Mandatory:** funcionalidad que debe ser implementada para el fin del trabajo.
 * **Nice to have:** funcionalidad importante, pero optativa, dado el alcance del trabajo.
 
-Sobre la tarea de desarrollo en sí, si bien cada uno trabajó por su cuenta en las tareas asignadas, sobre todo al principio del desarrollo de cada uno de los componentes hicimos varias sesiones de _pair programming_, una técnica que nos permitió además combinar la programación con el diseño técnico de las funcionalidades que ibamos agregando al proyecto.
+Sobre la tarea de desarrollo en sí, si bien cada uno trabajó por su cuenta en las tareas asignadas, sobre todo al principio del desarrollo hicimos varias sesiones de _pair programming_, una técnica que nos permitió además combinar la programación con el diseño técnico de las funcionalidades que íbamos agregando al proyecto.
 
-Sobre el uso de Github, se trabajó mediante el uso de _feature branches_, y _pull requests_ con pedido de _review_ por el otro desarrollador del equipo. Se tomó como base el _branch_ **develop**.
+Sobre el uso de Github, en la medida de lo posible se trabajó mediante el uso de _feature branches_, y _pull requests_ con pedido de _review_ por el otro desarrollador del equipo. Se tomó como base el _branch_ **develop**.
 
 ## Comunicación
 En cuanto a la comunicación, se creó un canal privado en el workspace de Slack perteneciente a la materia dictada en la facultad por el tutor del trabajo. Adicionalmente, los desarrolladores utilizaron la aplicación WhatsApp para sus comunicaciones diarias.
