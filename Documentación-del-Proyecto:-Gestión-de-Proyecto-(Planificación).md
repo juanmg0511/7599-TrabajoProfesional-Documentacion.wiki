@@ -57,4 +57,9 @@ Se adjunta a continuación el cronograma del proyecto terminado:
 ![alt text](
 https://raw.githubusercontent.com/juanmg0511/7599-TrabajoProfesional-Documentacion/main/Documentos/Proyecto/Diagramas/Cronograma%20Macro%2075.99%20v3.png "Planificación del proyecto con seguimiento")
 
+En el diagrama se puede apreciar el desarrollo del proyecto, cada columna representa la semana que comienza con el número que se muestra en el encabezado:
+
+* Se comenzó con el desarrollo la semana del 24 de Mayo del 2021, luego de la aprobación de la propuesta:
+  * Como esto fue durante el transcurso de un cuatrimestre, se realizaron tareas de planificación y organización general, una vez por semana.
+  * La pausa en el verano del 2022 se debió a que nos encontrábamos cursando materias y fue necesario rendir los finales correspondientes.
 
