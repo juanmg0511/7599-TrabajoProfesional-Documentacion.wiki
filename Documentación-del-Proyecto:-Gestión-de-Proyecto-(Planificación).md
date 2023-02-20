@@ -1,4 +1,8 @@
-X
+## Estimación inicial
+
+En esta sección mostramos el listado de iteraciones que se definieron. Adicionalmente, se incluyen otras etapas y actividades que son relevantes al proyecto.
+
+Cada tarea lleva asociada una estimación en horas, junto con la cantidad de recursos asignados, que puede en este caso ser de 1 o 2 desarrolladores.
 
 | Iteración | Descripción | Recursos | Esfuerzo | Total |
 | :-: | --- | :-: | :-: | :-: |
