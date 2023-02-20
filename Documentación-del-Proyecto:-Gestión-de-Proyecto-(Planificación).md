@@ -32,15 +32,27 @@ Junto con la estimación precedente, debemos contabilizar un 10% adicional al to
 | _Gestión de proyecto_ | 72 |
 | **Total** | **787** |
 
-El total de horas se calculó de acuerdo al requerimiento de la facultad de que el trabajo debe realizarse en el transcurso de 2 cuatrimestres de 16 semanas cada uno.
+El total de horas se calculó de acuerdo al requerimiento de la facultad de que el trabajo debe realizarse en el transcurso de 2 cuatrimestres de 16 semanas cada uno. Al entregar esta actividad 12 créditos por alumno (equivalentes a 12 horas semanales de cursada), las horas totales esperadas para este desarrollo, hecho de a 2, es:
 
-Al entregar esta actividad 12 créditos por alumno (equivalentes a 12 horas semanales de cursada), las horas totales esperadas para este desarrollo, hecho de a 2, es:
-
-12*16*2*2 = 768
+$$12 * 16 * 2 * 2 = 768$$
 
 ## Estructura de las iteraciones
-X
+
+En base a la [metodología](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Gesti%C3%B3n-de-Proyecto-(Organizaci%C3%B3n)#metodolog%C3%ADa-de-trabajo) de trabajo elegida, se definió la estructura de cada una de las iteraciones. Por lo general se intentó seguir la misma secuencia de actividades, a saber:
+
+* Investigación
+* Diseño
+* Construcción
+* Testing/Rework
+* Documentación
+
+Esto se debe a que por lo general necesitamos de varias sesiones de aprendizaje/investigación sobre los temas a desarrollar, dado que no teníamos experiencia previa. Esto ha sido sobre de temas amplios y abstractos como PCG o sobre tecnologías en particular, como el motor Unity o el _framework_ REACT.JS. Debido a esta situación, fue natural encarar el trabajo en el orden que se describe, para la mayoría de la iteraciones definidas.
 
 ## Seguimiento de avance
-X
+
+El seguimiento del avance en el trabajo se realizó mediante las reuniones de avance con el tutor, documentándolo en un tablero en la plataforma Notion, y a nivel _macro_ se llevó la planificación en forma de diagrama de Gantt.
+
+Se adjunta a continuación el cronograma del proyecto terminado:
+
+
 
