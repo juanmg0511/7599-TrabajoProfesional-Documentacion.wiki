@@ -9,9 +9,7 @@
 ### Gestión de proyecto
 * [Organización][doc-gp-org]
 * [Planificación][doc-gp-pln]
-* [Seguimiento de avance][doc-gp-sga]
-* [Asignación de tareas][doc-gp-ast]
-* [Testing y seguimiento de issues][doc-gp-tst]
+* [Testing][doc-gp-tst]
 * [Estrategia para el diseño de la solución][doc-gp-est]
 ### Reflexión
 * [Dificultades encontradas][doc-re-de]
@@ -19,7 +17,7 @@
 * [Deuda técnica][doc-re-dt]
 * [Migración a plataformas *mobile*][doc-re-mi]
 * [Próximos pasos][doc-re-pp]
-* [Conclusión][doc-re-co]
+* [Conclusiones][doc-re-co]
 ## FIUBA CloudSync
 ### [General][fcs-ge]
 * [Arquitectura][fcs-ge-arq]
