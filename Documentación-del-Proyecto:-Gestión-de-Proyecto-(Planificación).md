@@ -54,5 +54,7 @@ El seguimiento del avance en el trabajo se realizó mediante las reuniones de av
 
 Se adjunta a continuación el cronograma del proyecto terminado:
 
+![alt text](
+https://raw.githubusercontent.com/juanmg0511/7599-TrabajoProfesional-Documentacion/main/Documentos/Proyecto/Diagramas/Cronograma%20Macro%2075.99%20v3.png "Planificación del proyecto con seguimiento")
 
 
