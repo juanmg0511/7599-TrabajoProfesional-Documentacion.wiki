@@ -63,3 +63,6 @@ En el diagrama se puede apreciar el desarrollo del proyecto, cada columna repres
   * Como esto fue durante el transcurso de un cuatrimestre, se realizaron tareas de planificación y organización general, una vez por semana.
   * La pausa en el verano del 2022 se debió a que nos encontrábamos cursando materias y fue necesario rendir los finales correspondientes.
 
+Hechas estas aclaraciones, consideramos que pudimos seguir la planificación, en líneas generales, sin grandes desvíos. Sin embargo, en algunas oportunidades fue necesario suspender alguna tarea para poder avanzar con otros aspectos del proyecto: esto se puede ver en marcado en gris en el diagrama.
+
+Donde si tuvimos un desvío grande fue en el tiempo empleado, no tanto en cuanto al esfuerzo (horas), si no en la extensión del proyecto. La facultad estima que el proyecto debe finalizarse en aproximadamente 1 año, mientras que en nuestro caso ese tiempo fue de aproximadamente un año y medio.
