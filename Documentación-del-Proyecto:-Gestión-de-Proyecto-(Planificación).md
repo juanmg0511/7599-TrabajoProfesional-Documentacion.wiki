@@ -3,6 +3,15 @@ X
 | Iteración | Descripción | Recursos | Esfuerzo | Total |
 | :-: | --- | :-: | :-: | :-: |
 | - | _Pre-Propuestas_<br>_Investigación previa_<br>_Propuesta_ | 2<br>2<br>2 | 5<br>5<br>15 | 10<br>10<br>30 |
+| 1 | **Inicial: Juego RPG**<br><br>_Diseño general y reglas_<br>_Diseño funcional_<br>_Armado de ambientes_<br>_Construcción de aplicación básica en Unity para tomar de base_<br>_Documentación inicial_ | <br><br>2<br>2<br>1<br>1<br>2 | <br><br>5<br>5<br>10<br>20<br>5 | <br><br>10<br>10<br>10<br>20<br>10 |
+-- | -- | -- | -- | --
+
+
+</div></b>
+| - | _Reuniones_ | 2 | 10 | 20 |
+| - | _Presentación_ | 2 | 15 | 30 |
+
+</div></b>
 
 X
 
