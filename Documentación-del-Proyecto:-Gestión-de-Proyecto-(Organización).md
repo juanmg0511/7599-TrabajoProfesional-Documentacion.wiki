@@ -17,6 +17,14 @@ La organización y coordinación del equipo de trabajo se basó en la realizaci�
 
 Estas reuniones fueron documentadas en [minutas](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/tree/main/Minutas), disponibles en el repositorio de Documentación del proyecto.
 
+Una mención especial merecen también las reuniones que fueron realizadas para el diseño del juego, en lo que respecta a los aspectos funcionales:
+
+* Nombre del juego, personajes e historia.
+* Reglas y modo de juego.
+* Selección de _assets_ gráficos y de sonido.
+
+Para encarar estas tareas se realizaron 4 jornadas presenciales, de aproximadamente 6 horas de duración, en las que se encaró cada uno de estos temas. Como resultado se generó un [documento](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/blob/main/Documentos/Juego/Game%20Design%20Document.pdf) de diseño del juego, que puede consultarse en el repositorio.
+
 ## Metodología de trabajo
 En cuanto a la metodología de trabajo, se pueden destacar varios aspectos:
 
@@ -45,8 +53,3 @@ Sobre el uso de Github, en la medida de lo posible se trabajó mediante el uso d
 ## Comunicación
 En cuanto a la comunicación, se creó un canal privado en el workspace de Slack perteneciente a la materia dictada en la facultad por el tutor del trabajo. Adicionalmente, los desarrolladores utilizaron la aplicación WhatsApp para sus comunicaciones diarias.
 
-## Diseño de la solución
-X
-
-## Esfuerzo de testing
-X
