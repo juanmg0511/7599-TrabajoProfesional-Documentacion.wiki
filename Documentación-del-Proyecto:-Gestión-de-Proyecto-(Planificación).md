@@ -32,3 +32,9 @@ Junto con la estimación precedente, debemos contabilizar un 10% adicional al to
 | _Gestión de proyecto_ | 72 |
 | **Total** | **787** |
 
+## Estructura de las iteraciones
+X
+
+## Seguimiento de avance
+X
+
