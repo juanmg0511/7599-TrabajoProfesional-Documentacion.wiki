@@ -1,5 +1,10 @@
 X
 
+| Iteración | Descripción | Recursos | Esfuerzo | Total |
+| -:- | --- | -:- | -:- | -:- |
+| - | Pre-Propuestas<br>Investigación previa<br>Propuesta | 2<br>2<br>2 | 5<br>5<br>15 | 10<br>10<br>30 |
+
+X
 
 
 | Descripción | Esfuerzo |
