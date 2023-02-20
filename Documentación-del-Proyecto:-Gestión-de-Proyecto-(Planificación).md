@@ -4,12 +4,12 @@ X
 | :-: | --- | :-: | :-: | :-: |
 | - | _Pre-Propuestas_<br>_Investigación previa_<br>_Propuesta_ | 2<br>2<br>2 | 5<br>5<br>15 | 10<br>10<br>30 |
 | 1 | **Inicial: Juego RPG**<br><br>_Diseño general y reglas_<br>_Diseño funcional_<br>_Armado de ambientes_<br>_Construcción de aplicación básica en Unity para tomar de base_<br>_Documentación inicial_ | <br><br>2<br>2<br>1<br>1<br>2 | <br><br>5<br>5<br>10<br>20<br>5 | <br><br>10<br>10<br>10<br>20<br>10 |
-| 2 | **PCG: Generación de niveles/enemigos**<br><br>_Investigación_<br>_Diseño_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | 22222 | 1525451010 | 3050902020 |
-| 3 | **DDA: Dificultad Adaptativa**<br><br>_Investigación_<br>_Diseño_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | 22222 | 10103055 | 2020601010 |
-| 4 | **Integración: Juego RPG**<br><br>_Integración de PCG y DDA_<br>_Testing/Rework_ | 22 | 155 | 3010 |
-| 5 | **UI y Ajustes: Juego RPG**<br><br>_Aprovisionamiento/generación de Assets: sprites, fonts, sfx, música_<br>_Construcción de UI y Ajustes_<br>_Testing/Rework_<br>_Documentación_ | 2122 | 54055 | 10401010 |
-| 6 | **Construcción: CloudSync**<br><br>_Armado de ambientes_<br>_Diseño API REST_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | 11121 | 5102055 | 51020105 |
-| 7 | **Integración: Juego RPG y CloudSync**<br><br>_Deploy CloudSync en Internet_<br>_Configuración CloudSync en Internet_<br>_Testing/Rework solución completa_<br>_Documentación definitiva_ | 1122 | 322010 | 324020 |
+| 2 | **PCG: Generación de niveles/enemigos**<br><br>_Investigación_<br>_Diseño_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | <br><br>2<br>2<br>2<br>2<br>2 | <br><br>15<br>25<br>45<br>10<br>10 | <br><br>30<br>50<br>90<br>20<br>20 |
+| 3 | **DDA: Dificultad Adaptativa**<br><br>_Investigación_<br>_Diseño_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | <br><br>2<br>2<br>2<br>2<br>2 | <br><br>10<br>10<br>30<br>5<br>5 | <br><br>20<br>20<br>60<br>10<br>10 |
+| 4 | **Integración: Juego RPG**<br><br>_Integración de PCG y DDA_<br>_Testing/Rework_ | <br><br>2<br>2 | <br><br>15<br>5 | <br><br>30<br>10 |
+| 5 | **UI y Ajustes: Juego RPG**<br><br>_Aprovisionamiento/generación de Assets: sprites, fonts, sfx, música_<br>_Construcción de UI y Ajustes_<br>_Testing/Rework_<br>_Documentación_ | <br><br>2122 | <br><br>54055 | <br><br>10401010 |
+| 6 | **Construcción: CloudSync**<br><br>_Armado de ambientes_<br>_Diseño API REST_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | <br><br>11121 | <br><br>5102055 | <br><br>51020105 |
+| 7 | **Integración: Juego RPG y CloudSync**<br><br>_Deploy CloudSync en Internet_<br>_Configuración CloudSync en Internet_<br>_Testing/Rework solución completa_<br>_Documentación definitiva_ | <br><br>1122 | <br><br>322010 | <br><br>324020 |
 | - | _Reuniones_ | 2 | 10 | 20 |
 | - | _Presentación_ | 2 | 15 | 30 |
 
