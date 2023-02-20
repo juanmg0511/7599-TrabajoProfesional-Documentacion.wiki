@@ -45,3 +45,8 @@ Sobre el uso de Github, en la medida de lo posible se trabajó mediante el uso d
 ## Comunicación
 En cuanto a la comunicación, se creó un canal privado en el workspace de Slack perteneciente a la materia dictada en la facultad por el tutor del trabajo. Adicionalmente, los desarrolladores utilizaron la aplicación WhatsApp para sus comunicaciones diarias.
 
+## Diseño de la solución
+X
+
+## Esfuerzo de testing
+X
