@@ -1,18 +1,27 @@
 ## Composición del equipo
+El equipo de trabajo estuvo compuesto por:
 
-La organización del equipo de trabajo se basó en reuniones semanales de trabajo, para determinar los pasos a seguir en la semana siguiente, asignar tareas, y rever status. Estas reuniones fueron documentadas en [minutas](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/tree/main/Minutas), disponibles en el repositorio.
+* Tutor
+  * Leandro Ferrigno
 
-Adicionalmente, con una frecuencia inicialmente mensual, pero a partir de julio de 2022 cada 15 días, se realizaron reuniones de seguimiento con el tutor, para mostrar avance, recibir feedback y determinar el rumbo del desarrollo. Estas reuniones también fueron documentadas, de la misma forma que las de trabajo.
+* Desarrolladores
+  * Juan Manuel Gonzalez
+  * Diego Martins Forgan
 
-Se creó un workspace en Notion, que fue utilizado como repositorio central de las actividades del proyecto, con una página de bienvenida con links a los distintos recursos, un calendario de reuniones, las minutas de reunión, y un tablero para la asignación y seguimiento de las distintas tareas.
-
-
+Ambos estudiantes de la carrera de Ingeniería en Informática de la Universidad de Buenos Aires.
 
 ## Reuniones de trabajo
-X
+La organización y coordinación del equipo de trabajo se basó en la realización de reuniones. Principalmente se realizaron dos tipos de reuniones:
+
+* **De trabajo**: con frecuencia semanal, entre los desarrolladores, para determinar los pasos a seguir en la semana siguiente, asignar tareas, y rever status.
+* **De seguimiento**: con frecuencia mensual, entre los desarrolladores y el tutor, a fin mostrar avance, recibir feedback y determinar el rumbo del desarrollo.
+
+Estas reuniones fueron documentadas en [minutas](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/tree/main/Minutas), disponibles en el repositorio de Documentación del proyecto.
 
 ## Metodología de trabajo
 X
+
+Se creó un workspace en Notion, que fue utilizado como repositorio central de las actividades del proyecto, con una página de bienvenida con links a los distintos recursos, un calendario de reuniones, las minutas de reunión, y un tablero para la asignación y seguimiento de las distintas tareas.
 
 ## Asignación de tareas
 X
