@@ -27,7 +27,7 @@ Inicialmente se realizó una estimación de esfuerzo, que fue dividido en distin
 * **Iteración 3:** DDA
 * **Iteración 4:** Integración
 * **Iteración 5:** UI y Ajustes
-* **Iteración 6:** Construcción
+* **Iteración 6:** FIUBA CloudSync
 * **Iteración 7:** Integración
 
 Se planteó como metodología de trabajo utilizar un proceso de desarrollo ágil, basado en scrum. A tal fin se creó un workspace en [Notion](https://www.notion.so/cea066352ad74042b1a85bb06ed246f1?v=df5f64da06df47daa2f3477a10fa6628), que fue utilizado como repositorio central de las actividades del proyecto, con una página de bienvenida con links a los distintos recursos, un calendario de reuniones, las minutas de reunión, y un tablero para la asignación y seguimiento de las distintas tareas.
