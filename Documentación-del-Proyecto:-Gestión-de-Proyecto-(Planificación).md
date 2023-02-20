@@ -13,10 +13,7 @@ X
 | - | _Reuniones_ | 2 | 10 | 20 |
 | - | _Presentación_ | 2 | 15 | 30 |
 
-</div></b>
-
-X
-
+Junto con la estimación precedente, debemos contabilizar un 10% adicional al total de horas presentado, en concepto de administración/gestión de proyecto. En consecuencia, la estimación final en horas, en forma consolidada, resulta:
 
 | Descripción | Esfuerzo |
 | --- | --: |
