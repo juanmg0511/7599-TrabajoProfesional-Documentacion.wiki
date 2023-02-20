@@ -6,5 +6,8 @@ Se creó un workspace en Notion, que fue utilizado como repositorio central de l
 
 En cuanto a la comunicación, se creó un canal privado en el workspace de Slack perteneciente a la materia dictada en la facultad por el tutor del trabajo. Adicionalmente, los desarrolladores utilizaron la aplicación WhatsApp para sus comunicaciones diarias.
 
+## Metodología de trabajo
+X
+
 ## Asignación de tareas
 X
