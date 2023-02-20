@@ -7,9 +7,9 @@ X
 | 2 | **PCG: Generación de niveles/enemigos**<br><br>_Investigación_<br>_Diseño_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | <br><br>2<br>2<br>2<br>2<br>2 | <br><br>15<br>25<br>45<br>10<br>10 | <br><br>30<br>50<br>90<br>20<br>20 |
 | 3 | **DDA: Dificultad Adaptativa**<br><br>_Investigación_<br>_Diseño_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | <br><br>2<br>2<br>2<br>2<br>2 | <br><br>10<br>10<br>30<br>5<br>5 | <br><br>20<br>20<br>60<br>10<br>10 |
 | 4 | **Integración: Juego RPG**<br><br>_Integración de PCG y DDA_<br>_Testing/Rework_ | <br><br>2<br>2 | <br><br>15<br>5 | <br><br>30<br>10 |
-| 5 | **UI y Ajustes: Juego RPG**<br><br>_Aprovisionamiento/generación de Assets: sprites, fonts, sfx, música_<br>_Construcción de UI y Ajustes_<br>_Testing/Rework_<br>_Documentación_ | <br><br>2122 | <br><br>54055 | <br><br>10401010 |
-| 6 | **Construcción: CloudSync**<br><br>_Armado de ambientes_<br>_Diseño API REST_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | <br><br>11121 | <br><br>5102055 | <br><br>51020105 |
-| 7 | **Integración: Juego RPG y CloudSync**<br><br>_Deploy CloudSync en Internet_<br>_Configuración CloudSync en Internet_<br>_Testing/Rework solución completa_<br>_Documentación definitiva_ | <br><br>1122 | <br><br>322010 | <br><br>324020 |
+| 5 | **UI y Ajustes: Juego RPG**<br><br>_Aprovisionamiento/generación de Assets_<br>_Construcción de UI y Ajustes_<br>_Testing/Rework_<br>_Documentación_ | <br><br>2<br>1<br>2<br>2 | <br><br>5<br>40<br>5<br>5 | <br><br>10<br>40<br>10<br>10 |
+| 6 | **Construcción: CloudSync**<br><br>_Armado de ambientes_<br>_Diseño API REST_<br>_Construcción_<br>_Testing/Rework_<br>_Documentación_ | <br><br>1<br>1<br>1<br>2<br>1 | <br><br>5<br>10<br>20<br>5<br>5 | <br><br>5<br>10<br>20<br>10<br>5 |
+| 7 | **Integración: Juego RPG y CloudSync**<br><br>_Deploy CloudSync en Internet_<br>_Configuración CloudSync en Internet_<br>_Testing/Rework solución completa_<br>_Documentación definitiva_ | <br><br>1<br>1<br>2<br>2 | <br><br>3<br>2<br>20<br>10 | <br><br>3<br>2<br>40<br>20 |
 | - | _Reuniones_ | 2 | 10 | 20 |
 | - | _Presentación_ | 2 | 15 | 30 |
 
