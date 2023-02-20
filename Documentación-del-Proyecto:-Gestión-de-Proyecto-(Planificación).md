@@ -1,6 +1,6 @@
 ## Estimación inicial
 
-En esta sección mostramos el listado de iteraciones que se definieron. Adicionalmente, se incluyen otras etapas y actividades que son relevantes al proyecto.
+En esta sección mostramos el listado de iteraciones que fueron definidas para completar toda la funcionalidad planificada. Adicionalmente, se incluyen otras etapas y actividades que son relevantes al proyecto.
 
 Cada tarea lleva asociada una estimación en horas, junto con la cantidad de recursos asignados, que puede en este caso ser de 1 o 2 desarrolladores.
 
@@ -31,6 +31,12 @@ Junto con la estimación precedente, debemos contabilizar un 10% adicional al to
 | _Otros_ | 100 |
 | _Gestión de proyecto_ | 72 |
 | **Total** | **787** |
+
+El total de horas se calculó de acuerdo al requerimiento de la facultad de que el trabajo debe realizarse en el transcurso de 2 cuatrimestres de 16 semanas cada uno.
+
+Al entregar esta actividad 12 créditos por alumno (equivalentes a 12 horas semanales de cursada), las horas totales esperadas para este desarrollo, hecho de a 2, es:
+
+12*16*2*2 = 768
 
 ## Estructura de las iteraciones
 X
