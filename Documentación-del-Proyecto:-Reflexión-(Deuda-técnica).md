@@ -6,7 +6,7 @@ Clasificaremos asimismo los puntos citados, entre corchetes, según el cuadrante
 
 | | **Imprudente** | **Prudente** |
 | --- | --- | --- |
-| **Deliberado** | _no tenemos tiempo para diseñar_ | _tenemos que entregar ahora y lidiar con las consecuencias_ |
+| **Deliberado** | _No tenemos tiempo para diseñar_ | _Tenemos que entregar ahora y lidiar con las consecuencias_ |
 | **Inadvertido** | _¿Qué es un diseño por capas?_ | _Ahora sabemos como deberíamos haberlo hecho_ | 
 
 Un tema no menor es que si clasificamos la mayoría de estos casos estaríamos en el caso **Prudente/Inadvertido**. Esto se debe principalmente a que no teníamos experiencia previa con muchas de las cosas que construimos. Tratamos de evitar en todo momento caer en ambos casos del tipo **Imprudente**, y consideramos que no hemos incurrido en ellos, dedicando suficiente tiempo a estudio previo e investigación. Luego de acordada con el tutor la fecha límite para entregar el trabajo, si consensuamos con él dejar algunas funcionalidades fuera de alcance, lo que consideramos incurre en un caso **Prudente/Deliberado**.
@@ -49,5 +49,5 @@ A fin de tener una mejor granularidad, dividiremos estos puntos por componente.
 
 ---
 
-<sup>1</sup> Rogue
+<sup>1</sup> Rogue . 
 <sup>2</sup> Rogue
