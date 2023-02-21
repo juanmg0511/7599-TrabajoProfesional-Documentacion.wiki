@@ -8,7 +8,7 @@ A lo largo del desarrollo del trabajo debimos sortear distintas dificultades, de
 * Al tener todo hosteado en la nube, pudimos ver cómo los diversos servicios pueden cambiar de forma repentina políticas que afectan  la funcionalidad configurada, y es necesario tener siempre un plan de contingencia para estos casos. El ejemplo que podemos mencionar es la eliminación del _free tier_ de Heroku.
 * Lograr que el servicio de sincronización funcione utilizando los _free_ tiers de las plataformas utilizadas:
   * El deploy de la Web Admin no se pudo hacer en forma directa sobre Heroku, porque fallaba el build por falta de recursos. Finalmente se deployó containerizado, pero se evaluó migrar a Vercel o Azure esta parte de la Web. Entender por que fallaba el build y por consiguiente el deploy consumió muchas horas de _troubleshooting_.
-  * Los tests de la Web Admin utilizando el framework Jest (default para create-react_app) no funcionaron correctamente con el template de CoreUI, y siendo este el método recomendado por los autores para generar una app basada en su template. 
+  * Los tests de la Web Admin utilizando el framework Jest (default para create-react_app) no funcionaron correctamente con el template de CoreUI, con el agravante que este es el método recomendado por los autores para generar una app basada en su template. 
 * Optimizar las configuraciones de los servicios (gunicorn, nginx) para correr en el _free_ tier de Heroku: al principio con la configuración por default se colgaban porque consumían todos los recursos disponibles. Logramos 
 
 ## Juego
