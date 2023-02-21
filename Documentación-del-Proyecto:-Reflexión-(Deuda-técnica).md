@@ -1,8 +1,8 @@
-En esta sección repasaremos nuestra deuda técnica, basándonos en la definición original de Ward Cunningham, que podemos resumir como:
+En esta sección repasaremos nuestra deuda técnica, basándonos en la definición original de Ward Cunningham<sup>1</sup>, que podemos resumir como:
 
 <p align="center" ><i>El costo del retrabajo adicional causado por la elección de la solución más rápida en lugar de la más efectiva</i></p>
 
-Clasificaremos asimismo los puntos citados, entre corchetes, según el cuadrante planteado por Martin Fowler para la deuda técnica, a saber:
+Clasificaremos asimismo los puntos citados, entre corchetes, según el cuadrante planteado por Martin Fowler<sup>2</sup> para la deuda técnica, a saber:
 
 | | **Imprudente** | **Prudente** |
 | --- | --- | --- |
@@ -46,3 +46,8 @@ A fin de tener una mejor granularidad, dividiremos estos puntos por componente.
 * [PD] No se implementó la funcionalidad de "visualización y cambio de avatar".
 * [PD] No se implementaron las funcionalidades identificadas como "nice to have".
 * [PD] Falta de test automatizados.
+
+---
+
+<sup>1</sup> Rogue
+<sup>2</sup> Rogue
