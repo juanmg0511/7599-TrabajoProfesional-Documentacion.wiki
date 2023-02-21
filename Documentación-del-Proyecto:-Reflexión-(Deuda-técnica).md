@@ -44,7 +44,11 @@ A fin de tener una mejor granularidad, dividiremos estos puntos por componente.
   * Repetición de código evitable.
 * [PD] No se implementó la funcionalidad de "Sign In with Google".
 * [PD] No se implementó la funcionalidad de "visualización y cambio de avatar".
-* [PD] No se implementaron las funcionalidades identificadas como "nice to have".
+* [PD] No se implementaron las funcionalidades identificadas como "nice to have" en nuestro tablero de [Trello](https://trello.com/b/jpnfDYNv/escape-from-nodnol):
+  * Arte para niveles y hechizos.
+  * Agregar más música y mejores SFX.
+  * Nivel tutorial.
+  * Pathfinding para los enemigos.
 * [PD] Falta de test automatizados.
 
 ---
