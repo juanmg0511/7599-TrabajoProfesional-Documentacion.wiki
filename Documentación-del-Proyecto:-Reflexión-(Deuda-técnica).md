@@ -2,28 +2,38 @@ En esta sección repasaremos nuestra deuda técnica, basándonos en la definici�
 
 <p align="center" ><i>El costo del retrabajo adicional causado por la elección de la solución más rápida en lugar de la más efectiva</i></p>
 
-A fin de tener una mejor granularidad, dividiremos estos puntos por componente.
+A fin de tener una mejor granularidad, dividiremos estos puntos por componente. Un tema no menor es que si clasificamos la mayoría de estos casos según el cuadrante planteado por Martin Fowler, estaríamos en el caso Prudente/Inadvertido, resumible por la frase "_ahora sabemos cómo deberíamos haberlo hecho_". 
 
 ## FIUBA CloudSync
 
 ### AuthServer
-* 1
-* 2
-* 3
+* No uso de feature branches + PR en el repositorio.
+* Algunos métodos quedaron muy largos y complejos:
+  * Código más difícil de mantener.
+  * Código menos legible.
+* Uso de **Marshmallow** y _schemas_ en vez de **reqparse**:
+  * Repetición de código evitable.
+* Funcionalidad de "Sign In with Google" implementada pero sin uso.
 
 ### AppServer
-* 1
-* 2
-* 3
+* No uso de feature branches + PR en el repositorio.
+* Uso de **Marshmallow** y _schemas_ en vez de **reqparse**:
+  * Repetición de código evitable.
 
 ### WebAdmin
-* 1
-* 2
-* 3
+* Algunas funcionalidades complejas, basadas en múltiples componentes, se podrían haber construidos como componentes:
+  * Código más difícil de mantener.
+  * Código menos legible.
+  * Repetición de código evitable.  
+* Configuración de pipeline CI/CD:
+  * Falta de test unitarios.
 
 ## Juego
-* 1
-* 2
-* 3
-* 4
-* 5
+* Separación de responsabilidades entre GameManager y APIRequestHandler:
+  * Código más difícil de mantener.
+  * Código menos legible.
+  * Repetición de código evitable.
+* No se implementó la funcionalidad de "Sign In with Google".
+* No se implementó la funcionalidad de "visualización y cambio de avatar".
+* No se implementaron las funcionalidades identificadas como "nice to have".
+* Falta de test automatizados.
