@@ -30,7 +30,7 @@ A fin de tener una mejor granularidad, dividiremos estos puntos por componente.
   * Repetición de código evitable.
 
 ### WebAdmin
-* [PI] Algunas funcionalidades complejas, basadas en múltiples componentes, se podrían haber construidos como componentes:
+* [PI] Algunas funcionalidades complejas, basadas en múltiples componentes, se podrían haber construido como componentes:
   * Código más difícil de mantener.
   * Código menos legible.
   * Repetición de código evitable.  
