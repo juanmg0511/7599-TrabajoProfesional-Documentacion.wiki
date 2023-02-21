@@ -4,7 +4,7 @@ Nuestro objetivo final sería publicar una versión inicial de "Escape from NODN
 
 Sin embargo, por más que nuestro producto tenga hoy un buen nivel, consideramos que para tener un juego terminado publicable existen una serie de pasos a seguir, que hemos esbozado en la siguiente lista:
 
-* Implementación de puntos "nice to have", especificados en nuestro tablero de Trello:
+* Implementación de puntos "nice to have", especificados en nuestro tablero de [Trello](https://trello.com/b/jpnfDYNv/escape-from-nodnol):
   * Arte para niveles y hechizos.
   * Agregar más música y mejores SFX.
   * Nivel tutorial.
