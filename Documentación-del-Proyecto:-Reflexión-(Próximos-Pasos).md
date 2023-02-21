@@ -5,7 +5,10 @@ Nuestro objetivo final sería publicar una versión inicial de "Escape from NODN
 Sin embargo, por más que nuestro producto tenga hoy un buen nivel, consideramos que para tener un producto terminado publicable existen una serie de pasos a seguir, que hemos esbozado en la siguiente lista:
 
 * Implementación de puntos "nice to have", especificados en nuestro tablero de Trello:
-  * 
+  * Arte para niveles y hechizos.
+  * Agregar más música y mejores SFX.
+  * Nivel tutorial.
+  * Pathfinding para los enemigos.
 * Sesiones de experiencia de juego con usuarios experimentados, para recibir Feedback:
   * Features que sería bueno agregar.
   * Tuneo de stats (dificultad) para mejorar jugabilidad.
@@ -13,6 +16,7 @@ Sin embargo, por más que nuestro producto tenga hoy un buen nivel, consideramos
   * Inventario.
   * Items/Cofres.
   * Distintas armas meleé.
+  * Posibilidad de aprender nuevos hechizos.
   * Etc.
 * Integración con Steam Cloud.
 * Testing y ajustes:
