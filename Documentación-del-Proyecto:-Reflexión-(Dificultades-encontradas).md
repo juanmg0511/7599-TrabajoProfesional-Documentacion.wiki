@@ -1,4 +1,4 @@
-A lo largo del desarrollo del trabajo hemos debido sortear distintas dificultades, de las cuales elegimos destacar las siguientes:
+A lo largo del desarrollo del trabajo debimos sortear distintas dificultades, de las cuales elegimos destacar las siguientes:
 
 ## Proyecto
 * En algunas oportunidades nos costó gestionar el tiempo de dedicación al trabajo junto con cuestiones de la vida (académica o no) que acompañaban el desarrollo: por ejemplo el inicio de un trabajo nuevo, rendir finales, etc.
