@@ -2,13 +2,14 @@ Dedicamos esta sección a las Lecciones Aprendidas durante el desarrollo del pro
 
 <p align="center"><i>El conocimiento adquirido durante un proyecto, que muestra cómo se trataron los eventos del proyecto o como deberán abordarse en el futuro con el propósito de mejorar el desempeño futuro.</i></p>
 
+En este contexto, destacamos las siguientes Lecciones Aprendidas:
 
-
-
-(es medio una lección aprendida también. La próxima intentar usar el plugin que trae unity para trabajo colaborativo)
-
-la nube!!
-
+* 1
+* 2
+* 3
+* 4
+* (es medio una lección aprendida también. La próxima intentar usar el plugin que trae unity para trabajo colaborativo)
+* la nube!!
 
 ---
 
