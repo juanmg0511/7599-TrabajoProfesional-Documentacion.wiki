@@ -49,5 +49,5 @@ A fin de tener una mejor granularidad, dividiremos estos puntos por componente.
 
 ---
 
-<sup>1</sup> Jean-Louis Letouzey, Declan Whelan. Introduction to the Technical Debt Concept. Agile Alliance [S/D Año].  
-<sup>2</sup> Rogue
+<sup>1</sup> Jean-Louis Letouzey, Declan Whelan. [Introduction to the Technical Debt Concept](https://www.agilealliance.org/wp-content/uploads/2016/05/IntroductiontotheTechnicalDebtConcept-V-02.pdf). Agile Alliance [S/D Año].  
+<sup>2</sup> Martin Fowler. [Technical Debt Quadrant](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html).
