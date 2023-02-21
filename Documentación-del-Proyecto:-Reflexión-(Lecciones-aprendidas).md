@@ -5,11 +5,11 @@ Dedicamos esta sección a las Lecciones Aprendidas durante el desarrollo del pro
 En este contexto, destacamos las siguientes Lecciones Aprendidas:
 
 ## Proyecto
-* 1
-* 2
-* 3
+* Mantener una comunicación fluida, reuniones periódicas y <ins>consistencia</ins> en la comunicación. Esto resulta fundamental para reducir las posibilidades de "dejarse estar" y abandonar el proyecto.
+* No desestimar el valor de una adecuada gestión del proyecto, y llevarla al día. En un proyecto prolongado como este, es importantísimo estar ordenados y tener una visión de la planificación macro en todo momento, así como documentar las acciones/decisiones tomadas.
+* Tener claro en todo momento objetivo y alcance: es muy fácil salirse de _scope_ y "estirar" el proyecto innecesariamente. Negociar los cambios con el tutor apenas sean detectados.
 * 4
-* 5
+* Documentar bien y <ins>con tiempo</ins>: tanto el código como el proyecto en sí. Esta tarea suele dejarse para el final y consume muchísimo tiempo, y puede hasta comprometer fechas de finalización si no se la ataca adecuadamente.
 
 ## Desarrollo
 * Utilizar _feature branches_ y _mergear_ con PR+Review por un compañero. Esto mejora la calidad del código sensiblemente.
