@@ -12,4 +12,4 @@ la nube!!
 
 ---
 
-<sup>1</sup>A Guide to the Project Management Body of Knowledge (PMBOK® Guide), Project Management Institute [2017].
+<sup>1</sup>Guía de los Fundamentos para la Dirección de Proyectos (Guía PMBOK), 7<sup>ma</sup> Edición. PMI, 2021.
