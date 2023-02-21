@@ -4,10 +4,17 @@ Dedicamos esta sección a las Lecciones Aprendidas durante el desarrollo del pro
 
 En este contexto, destacamos las siguientes Lecciones Aprendidas:
 
+## Proyecto
 * 1
 * 2
 * 3
 * 4
+* 5
+
+## Desarrollo
+* 1
+* 2
+* 3
 * (es medio una lección aprendida también. La próxima intentar usar el plugin que trae unity para trabajo colaborativo)
 * la nube!!
 
