@@ -49,5 +49,5 @@ A fin de tener una mejor granularidad, dividiremos estos puntos por componente.
 
 ---
 
-<sup>1</sup> Rogue . 
+<sup>1</sup> Jean-Louis Letouzey, Declan Whelan. Introduction to the Technical Debt Concept. Agile Alliance [S/D Año].  
 <sup>2</sup> Rogue
