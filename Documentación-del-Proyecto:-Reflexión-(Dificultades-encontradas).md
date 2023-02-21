@@ -5,7 +5,11 @@ A lo largo del desarrollo del trabajo hemos debido sortear distintas dificultade
 * En general podemos citar temas de cómo diseñar un componente de la solución sin tener experiencia previa en el tema. Esto aplica tanto a lenguajes y tecnologías como también a temas más de infraestructura, como por ejemplo la configuración de DNS y la CDN utilizadas para el _deploy_ de FIUBA CloudSync.
 
 ## FIUBA CloudSync
-  *  
+* Al tener los servicios hosteados en la nube, podemos ver 
+* Lograr que el servicio de sincronización funcione utilizando los _free_ tiers de las plataformas utilizadas:
+  * Un claro ejemplo de esto fue que el deploy de la Web Admin no se pudo hacer en forma directa sobre Heroku, porque fallaba el build por falta de recursos. Finalmente se deployó containerizado, pero se evaluó migrar a Vercel o Azure esta parte de la Web.
+  *    
+* Optimizar las configuraciones de los servicios (gunicorn, nginx) para correr en el _free_ tier de Heroku: al principio con la configuración por default se colgaban porque consumían todos los recursos disponibles. Logramos 
 
 ## Juego
 * Dado que no teníamos conocimiento acerca del game engine, hubo que dedicar un tiempo a aprender cómo se usa, haciendo que algunas funcionalidades demoren más tiempo o que si tuviésemos que implementarlas ahora lo haríamos distinto.
