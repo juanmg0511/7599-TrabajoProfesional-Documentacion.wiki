@@ -2,14 +2,16 @@ En esta sección repasaremos nuestra deuda técnica, basándonos en la definici�
 
 <p align="center" ><i>El costo del retrabajo adicional causado por la elección de la solución más rápida en lugar de la más efectiva</i></p>
 
-A fin de tener una mejor granularidad, dividiremos estos puntos por componente. Clasificaremos asimismo los puntos citados, entre corchetes, según el cuadrante planteado por Martin Fowler para la deuda técnica, a saber:
+Clasificaremos asimismo los puntos citados, entre corchetes, según el cuadrante planteado por Martin Fowler para la deuda técnica, a saber:
 
 | | **Imprudente** | **Prudente** |
 | --- | --- | --- |
 | **Deliberado** | _no tenemos tiempo para diseñar_ | _tenemos que entregar ahora y lidiar con las consecuencias_ |
 | **Inadvertido** | _¿Qué es un diseño por capas?_ | _Ahora sabemos como deberíamos haberlo hecho_ | 
 
-Un tema no menor es que si clasificamos la mayoría de estos casos según , estaríamos en el caso Prudente/Inadvertido, resumible por la frase "_ahora sabemos cómo deberíamos haberlo hecho_". 
+Un tema no menor es que si clasificamos la mayoría de estos casos según, estaríamos en el caso **Prudente/Inadvertido**. Esto se debe principalmente a que no teníamos experiencia previa con muchas de las cosas que construimos. Tratamos de evitar en todo momento caer en ambos casos del tipo **Imprudente**, y consideramos que no hemos incurrido en ellos, dedicando suficiente tiempo a estudio previo e investigación. Luego de acordada con el tutor la fecha límite para entregar el trabajo, si consensuamos con él dejar algunas funcionalidades como fuera de alcance, lo que consideramos incurre en un caso **Prudente/Deliberado**.
+
+A fin de tener una mejor granularidad, dividiremos estos puntos por componente.
 
 ## FIUBA CloudSync
 
