@@ -5,10 +5,10 @@ A lo largo del desarrollo del trabajo hemos debido sortear distintas dificultade
 * En general podemos citar temas de cómo diseñar un componente de la solución sin tener experiencia previa en el tema. Esto aplica tanto a lenguajes y tecnologías como también a temas más de infraestructura, como por ejemplo la configuración de DNS y la CDN utilizadas para el _deploy_ de FIUBA CloudSync.
 
 ## FIUBA CloudSync
-* Al tener los servicios hosteados en la nube, podemos ver 
+* Al tener los servicios hosteados en la nube, pudimos ver cómo los diversos servicios pueden cambiar de forma repentina políticas que afectan  la funcionalidad configurada, y es necesario tener siempre un plan de contingencia para estos casos. El ejemplo que podemos mencionar es la eliminación del _free tier_ de Heroku.
 * Lograr que el servicio de sincronización funcione utilizando los _free_ tiers de las plataformas utilizadas:
-  * Un claro ejemplo de esto fue que el deploy de la Web Admin no se pudo hacer en forma directa sobre Heroku, porque fallaba el build por falta de recursos. Finalmente se deployó containerizado, pero se evaluó migrar a Vercel o Azure esta parte de la Web.
-  *    
+  * El deploy de la Web Admin no se pudo hacer en forma directa sobre Heroku, porque fallaba el build por falta de recursos. Finalmente se deployó containerizado, pero se evaluó migrar a Vercel o Azure esta parte de la Web.
+  * Los tests de la Web Admin utilizando la biblioteca JEST (default para create react app) no funcionaron correctamente con el template de CoreUI, y siendo este el método recomendado por los autores para generar una app basada en su template. 
 * Optimizar las configuraciones de los servicios (gunicorn, nginx) para correr en el _free_ tier de Heroku: al principio con la configuración por default se colgaban porque consumían todos los recursos disponibles. Logramos 
 
 ## Juego
