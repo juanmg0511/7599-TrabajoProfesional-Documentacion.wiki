@@ -1,11 +1,13 @@
-X
+Dedicamos esta sección a las Lecciones Aprendidas durante el desarrollo del proyecto. El PMBOK las define<sup>1</sup> como:
+
+<p align="center"><i>El conocimiento adquirido durante un proyecto, que muestra cómo se trataron los eventos del proyecto o como deberán abordarse en el futuro con el propósito de mejorar el desempeño futuro.</i></p>
+
+
+
+
 (es medio una lección aprendida también. La próxima intentar usar el plugin que trae unity para trabajo colaborativo)
 
 la nube!!
-
-En el PMBOK nos encontramos con la definición de Lecciones Aprendidas como “El conocimiento adquirido durante un proyecto, que muestra cómo se trataron los eventos del proyecto o como deberán abordarse en el futuro con el propósito de mejorar el desempeño futuro”.
-
-
 
 
 ---
