@@ -2,7 +2,7 @@ Desde el comienzo del proyecto hemos planteado al trabajo profesional como el "c
 
 Nuestro objetivo final sería publicar una versión inicial de "Escape from NODNOL" en la plataforma Steam, y dotar al programa de integración con Steam Cloud, reemplazando la funcionalidad brindada por FIUBA CloudSync.
 
-Sin embargo, por más que nuestro producto tenga hoy un buen nivel, consideramos que para tener un producto terminado publicable existen una serie de pasos a seguir, que hemos esbozado en la siguiente lista:
+Sin embargo, por más que nuestro producto tenga hoy un buen nivel, consideramos que para tener un juego terminado publicable existen una serie de pasos a seguir, que hemos esbozado en la siguiente lista:
 
 * Implementación de puntos "nice to have", especificados en nuestro tablero de Trello:
   * Arte para niveles y hechizos.
