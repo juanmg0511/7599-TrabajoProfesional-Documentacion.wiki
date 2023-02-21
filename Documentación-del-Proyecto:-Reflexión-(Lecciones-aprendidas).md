@@ -12,4 +12,4 @@ la nube!!
 
 ---
 
-<sup>1</sup>Autores varios. Guía de los Fundamentos para la Dirección de Proyectos (Guía PMBOK), 7<sup>ma</sup> Edición. Project Management Institute [2021].
+<sup>1</sup>Autores varios. <ins>Guía de los Fundamentos para la Dirección de Proyectos (Guía PMBOK)</ins>, 7<sup>ma</sup> Edición. Project Management Institute [2021].
