@@ -32,7 +32,7 @@ Para el sistema operativo iOS, los pasos son un poco más complicados, se necesi
 Un tema no menor a la hora de encarar una migración de este tipo es resolver los aspectos funcionales de la aplicación. En nuestro caso este problema tiene 2 grandes aristas:
 
 * **UI:** el juego se encuentra optimizado para pantallas de PC, con proporción de imagen 16:9 (aunque se adapta bien a otras proporciones).
-* **Controles:*** el juego está configurado para controlarse mediante un teclado y un mouse.
+* **Controles:** el juego está configurado para controlarse mediante un teclado y un mouse.
 
 ### Adaptación de UI
 
