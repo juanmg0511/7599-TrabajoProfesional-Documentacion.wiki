@@ -33,11 +33,6 @@
 * [CloudFlare][fcs-cf-cdn]
 * [Heroku][fcs-cf-hek]
 * [MongoDB Atlas][fcs-cf-mdb]
-## Wikis de componentes
-* [Juego Roguelike: "Escape from NODNOL"][wiki-jue]
-* [FIUBA CloudSync: AuthServer][wiki-aus]
-* [FIUBA CloudSync: AppServer][wiki-aps]
-* [FIUBA CloudSync: Web Admin][wiki-waa]
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Home
 [doc-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Introducci%C3%B3n
