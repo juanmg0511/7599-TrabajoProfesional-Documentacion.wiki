@@ -5,7 +5,7 @@ Dedicamos esta sección a las Lecciones Aprendidas durante el desarrollo del pro
 En este contexto, destacamos las siguientes Lecciones Aprendidas:
 
 ## Proyecto
-* Mantener una comunicación fluida, reuniones periódicas y <ins>consistencia</ins> en la comunicación. Esto resulta fundamental para reducir las posibilidades de "dejarse estar" y abandonar el proyecto.
+* Mantener una comunicación fluida, reuniones periódicas y <ins>constancia</ins> en la comunicación. Esto resulta fundamental para reducir las posibilidades de "dejarse estar" y abandonar el proyecto.
 * No desestimar el valor de una adecuada gestión del proyecto, y llevarla al día. En un proyecto prolongado como este, es importantísimo estar ordenados y tener una visión de la planificación macro en todo momento, así como documentar las acciones/decisiones tomadas.
 * Tener claro en todo momento objetivo y alcance: es muy fácil salirse de _scope_ y "estirar" el proyecto innecesariamente. Negociar los cambios con el tutor apenas sean detectados.
 * Para un proyecto como este, en el que teníamos claro al principio el tema pero no estaba diseñado el producto, y este diseño no salía de un relevamiento, utilizar una metodología ágil, que permita adaptarse a los cambios con el menor impacto posible. Una metodología tradicional hubiese, a nuestro criterio, hubiese traído muchos dolores de cabeza al principio del proyecto en lo que refiere a planificación de tareas y estimación de esfuerzo.
